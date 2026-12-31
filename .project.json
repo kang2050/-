@@ -1,0 +1,20 @@
+{
+  "name": "仙侣情缘·舞台背景视频",
+  "description": "《仙侣情缘（纯剧情版）》大型舞台演出的背景视频制作：按剧情分场出背景画面，参考风格视频见 media/参考",
+  "status": "active",
+  "kind": "app",
+  "created": "2026-12-31",
+  "urls": [],
+  "ports": [
+    {
+      "port": 6250,
+      "label": "dev",
+      "fixed": true
+    }
+  ],
+  "worklog": {
+    "path": ".memory/worklog.json",
+    "auto": true
+  },
+  "ownership": "personal"
+}
